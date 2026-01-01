@@ -1,0 +1,88 @@
+/* =======================
+   CATEGORY CONTAINER
+   ======================= */
+.category-wrapper {
+  /* background: #f7b3b3; soft pink like image */
+  padding: 0px 12px;
+  border-radius: 16px;
+  margin: 16px 12px;
+  /* margin-top: 70px; */
+}
+
+/* =======================
+   HORIZONTAL SCROLL
+   ======================= */
+.category-scroll {
+  display: flex;
+  gap: 14px;
+  height: 105px;
+  overflow-x: auto;
+  /* justify-content: center; */
+  /* overflow-y: hidden; */
+  -webkit-overflow-scrolling: touch;
+}
+
+.category-scroll::-webkit-scrollbar {
+  display: none;
+}
+
+/* =======================
+   CATEGORY TILE
+   ======================= */
+.category-tile {
+  min-width: 72px;
+  height: 92px;
+
+  background: transparent;
+  border: none;
+
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: flex-start;
+  /* overflow: hidden; */
+  padding: 5px 0px;
+  cursor: pointer;
+}
+
+/* =======================
+   ICON BOX
+   ======================= */
+.category-icon-box {
+  width: 60px;
+  height: 60px;
+  padding: 4px;
+  background: #fff;
+  border-radius: 14px;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  margin-bottom: 6px;
+}
+
+.category-icon-box img {
+  width: 50px;
+  height: 50px;
+  object-fit: contain;
+  border-radius: 50%;
+   mix-blend-mode: multiply;
+}
+
+/* =======================
+   TEXT
+   ======================= */
+.category-label {
+  font-size: 12px;
+  font-weight: 500;
+  color: #fff;
+  text-transform: capitalize;
+}
+
+/* ACTIVE STATE (OPTIONAL) */
+.category-tile.active .category-icon-box {
+  /* box-shadow: 0 6px 16px rgba(0, 0, 0, 0.25); */
+  border: 1px solid #000;
+  transform: scale(1.05);
+}

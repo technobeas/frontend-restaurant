@@ -1,0 +1,62 @@
+/* =========================
+   PRODUCT LIST (SCREENSHOT)
+   ========================= */
+
+.product-list {
+  padding: 16px 12px 24px;
+  background: #FAF7F5;
+  margin-bottom: 30px;
+}
+
+/* vertical list (NOT grid) */
+.product-grid {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+/* =========================
+   PAGINATION (UNCHANGED LOGIC)
+   ========================= */
+
+.pagination {
+  display: flex;
+  justify-content: center;
+  gap: 10px;
+  margin-top: 24px;
+  flex-wrap: wrap;
+}
+
+.page-btn {
+  min-width: 36px;
+  height: 36px;
+  border-radius: 10px;
+
+  background: #FFFFFF;
+  color: #1B181C;
+  border: none;
+
+  font-size: 13px;
+  font-weight: 500;
+  cursor: pointer;
+
+  box-shadow: 0 6px 16px rgba(0, 0, 0, 0.08);
+}
+
+.page-btn:active {
+  transform: scale(0.96);
+}
+
+.page-btn.active {
+  background: #EC838C;
+  color: #FFFFFF;
+  font-weight: 600;
+  box-shadow: 0 6px 18px rgba(236, 131, 140, 0.45);
+}
+
+.product-list-h2{
+  font-size: 18px;
+  font-weight: 600;
+  color: #1B181C; /* primary text */
+  margin-bottom: 10px;
+}

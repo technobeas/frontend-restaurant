@@ -1,0 +1,17 @@
+/* =========================
+   HOME HEADER (SCREENSHOT)
+   ========================= */
+
+.home-header {
+  position: relative;
+  padding-top: 64px; /* navbar space */
+  padding-bottom: 20px;
+
+  background: #F78D95;
+
+  border-bottom-left-radius: 32px;
+  border-bottom-right-radius: 32px;
+  margin-bottom: 10px;
+}
+
+
